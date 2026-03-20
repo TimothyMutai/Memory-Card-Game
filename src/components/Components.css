@@ -1,0 +1,12 @@
+.gameboard-cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    
+}
+
+.card{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
